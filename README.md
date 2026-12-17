@@ -10,7 +10,8 @@ and continuously exploring new technologies.
 
 ## `> connect`
 
-[GitLab](https://gitlab.com/savnahh)
+[GitLab](https://gitlab.com/savnahh) 
+[LinkedIn](https://www.linkedin.com/in/savona-shrestha)
 
 ---
 
