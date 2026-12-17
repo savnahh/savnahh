@@ -1,16 +1,25 @@
-## Hi there 👋
+![Savona Shrestha — Software Developer](./savona-banner.gif)
 
-<!--
-**savnahh/savnahh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## `> whoami`
 
-Here are some ideas to get you started:
+I'm Savona, a Software Developer passionate about building
+meaningful, accessible and user-friendly digital experiences.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy turning creative ideas into functional applications
+and continuously exploring new technologies.
+
+## `> tech_stack`
+
+`JavaScript` · `TypeScript` · `React` · `React Native` · `Git`
+
+## `> gitlab_rebased`
+
+[![Rebased cards](https://rebased.gitlab.com/savnahh/cards.svg)](https://rebased.gitlab.com/savnahh)
+
+## `> connect`
+
+[GitLab](https://gitlab.com/savnahh)
+
+---
+
+*Building, learning and refining — one commit at a time.* 💜
